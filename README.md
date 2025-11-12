@@ -1,4 +1,4 @@
-# Branch e Bound
+# Fila Cirurgica com Branch e Bound
 
 ### Universidade Federal de Sergipe - UFS  
 **Departamento de Computação - DCOMP**  
