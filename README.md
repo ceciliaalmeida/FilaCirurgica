@@ -110,7 +110,7 @@ Explicação detalhada sobre a problemática e solução com B&B:
 1. Instale o **Java** (preferencialmente a versão mais recente).  
 2. Faça o **download da pasta do projeto** ou clone o repositório:  
    ```bash
-   git clone https://github.com/ceciliaalmeida/ArvoreGeradoraMinima.git
+   git clone https://github.com/ceciliaalmeida/FilaCirurgica.git
 3. Compile e execute o projeto dentro da pasta src.
    
 demonstracao sobre usabilidade e interatividade com usuario
