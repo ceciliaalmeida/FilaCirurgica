@@ -1,2 +1,7 @@
-package filaCirurgica;public class Resultado {
+package filaCirurgica;
+
+public class Resultado {
+        boolean[] escolhidos;
+        int pontos;
+        double horas;
 }
