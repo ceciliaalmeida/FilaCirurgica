@@ -102,7 +102,7 @@ dentro desse caminho, pois sabe que nenhuma delas levará à solução
 
 ## 🎥 Demonstração em Vídeo
 Explicação detalhada sobre a problemática e solução com B&B:  
-👉 [Assista no YouTube](https://youtu.be/j9xW_13kZ6A)
+👉 [Assista no YouTube](https://www.youtube.com/watch?v=zcxZomatkRc)
 
 ---
 
@@ -118,7 +118,14 @@ demonstracao sobre usabilidade e interatividade com usuario
 🚀 Saída Esperada
 
 Ao executar o projeto, o B&B encontra a solução ótima e imprime as cirurgias escolhidas para que alcançem as 200h programadas de acordo com o seus respectivos pesos:
+EXEMPLO:
 
+Cronograma Ótimo:
+- BURSITE AGUDA | 34,0 h | prioridade 7
+- RECONSTRUÇÃO PATELAR | 76,0 h | prioridade 9
+- TRATO DE BRAÇO | 56,0 h | prioridade 5
 
+Horas totais: 166,0 / 200,0
+Prioridade total: 21
 
 Process finished with exit code 0

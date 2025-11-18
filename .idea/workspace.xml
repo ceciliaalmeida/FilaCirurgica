@@ -4,15 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f6fd93ce-c3aa-4f4f-9211-f82319e7bca2" name="Changes" comment="">
-      <changelist_data name="Cecilia Almeida" email="" />
+    <list default="true" id="f6fd93ce-c3aa-4f4f-9211-f82319e7bca2" name="Changes" comment="Alteração do projeto de agendamneto de cirurgias, o mesmo foi criado em estrutura mvc para atendimento com o algoritmo de branch e bound">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/filaCirurgica/BranchBound.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/filaCirurgica/BranchBound.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/filaCirurgica/Cirurgia.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/filaCirurgica/Cirurgia.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/filaCirurgica/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/filaCirurgica/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/filaCirurgica/No.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/filaCirurgica/No.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/filaCirurgica/Resultado.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/filaCirurgica/Resultado.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -117,8 +112,17 @@
       <workItem from="1762895928013" duration="181000" />
       <workItem from="1762896125947" duration="7033000" />
       <workItem from="1762904095417" duration="1661000" />
-      <workItem from="1762986422598" duration="1510000" />
+      <workItem from="1762986422598" duration="11543000" />
     </task>
+    <task id="LOCAL-00001" summary="Alteração do projeto de agendamneto de cirurgias, o mesmo foi criado em estrutura mvc para atendimento com o algoritmo de branch e bound">
+      <option name="closed" value="true" />
+      <created>1762989165383</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1762989165384</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -149,6 +153,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Alteração do projeto de agendamneto de cirurgias, o mesmo foi criado em estrutura mvc para atendimento com o algoritmo de branch e bound" />
+    <option name="LAST_COMMIT_MESSAGE" value="Alteração do projeto de agendamneto de cirurgias, o mesmo foi criado em estrutura mvc para atendimento com o algoritmo de branch e bound" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

@@ -9,7 +9,7 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         System.out.println("Mutirão Fila Zero – Otimizador de Cirurgias");
 
-        double capacidade = lerDouble(sc, "Capacidade total (padrão 200): ", 200);
+        double capacidade = lerDouble(sc, "Capacidade total (por padrão 200), mas caso deseje mudar: ", 200);
         int n = lerInt(sc, "Quantidade de cirurgias: ");
 
         List<Cirurgia> lista = new ArrayList<>();
@@ -21,7 +21,7 @@ public class Main {
             String nome = sc.nextLine().trim();
             if (nome.isEmpty()) nome = "Paciente " + (i + 1);
 
-            double dur = lerDouble(sc, "Duração (h): ");
+            double dur = lerDouble(sc, "Duração (horas): ");
             int pri = lerInt(sc, "Prioridade: ");
 
             lista.add(new Cirurgia(nome, dur, pri));
